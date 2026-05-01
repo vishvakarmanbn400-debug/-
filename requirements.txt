@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+numpy>=1.26,<2.0
+pandas>=2.2.2,<3.0
+torch==2.5.1+cu121
+transformers>=4.51.0,<5.0.0
+accelerate>=0.30.0
+datasets>=2.19.0
+peft>=0.11.0
+bitsandbytes>=0.43.1
+safetensors>=0.4.3
+sentencepiece>=0.2.0
+tqdm>=4.66.0
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+requests>=2.32.0
